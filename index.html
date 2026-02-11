@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>News Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📰 News Portal</div>
+    <div class="userbox">
+      <span id="whoami"></span>
+      <button id="logoutBtn" class="btn btn-light">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- LOGIN -->
+    <section id="page-login" class="page">
+      <h1>Login</h1>
+      <p>Select a user to simulate login.</p>
+
+      <div class="card">
+        <label for="userSelect">User</label>
+        <select id="userSelect"></select>
+        <button id="loginBtn" class="btn" type="button">Login</button>
+        <div class="error" id="loginError"></div>
+      </div>
+    </section>
+
+    <!-- LIST -->
+    <section id="page-list" class="page">
+      <div class="row between">
+        <h1>All News</h1>
+        <button id="goCreateBtn" class="btn">+ Create News</button>
+      </div>
+      <div id="newsList" class="list"></div>
+    </section>
+
+    <!-- CREATE -->
+    <section id="page-create" class="page">
+      <div class="row between">
+        <h1>Create News</h1>
+        <button class="btn btn-light" data-link="#/news">Back</button>
+      </div>
+
+      <form id="createForm" class="card">
+        <label>Title</label>
+        <input id="createTitle" type="text" placeholder="News title..." />
+
+        <label>Body (min 20 chars)</label>
+        <textarea id="createBody" rows="6" placeholder="Write the news..."></textarea>
+
+        <div class="error" id="createError"></div>
+        <button class="btn" type="submit">Publish</button>
+      </form>
+    </section>
+
+    <!-- DETAIL -->
+    <section id="page-detail" class="page">
+      <div class="row between">
+        <h1 id="detailTitle">News Detail</h1>
+        <button class="btn btn-light" data-link="#/news">Back</button>
+      </div>
+
+      <div class="card">
+        <div class="muted" id="detailAuthor"></div>
+        <p id="detailBody"></p>
+      </div>
+
+      <h2>Comments</h2>
+      <div id="commentsList" class="list"></div>
+
+      <form id="commentForm" class="card">
+        <label>Add a comment</label>
+        <input id="commentText" type="text" placeholder="Write a comment..." />
+        <div class="error" id="commentError"></div>
+        <button class="btn" type="submit">Post Comment</button>
+      </form>
+    </section>
+
+    <!-- EDIT -->
+    <section id="page-edit" class="page">
+      <div class="row between">
+        <h1>Edit News</h1>
+        <button class="btn btn-light" data-link="#/news">Back</button>
+      </div>
+
+      <form id="editForm" class="card">
+        <label>Title</label>
+        <input id="editTitle" type="text" />
+
+        <label>Body (min 20 chars)</label>
+        <textarea id="editBody" rows="6"></textarea>
+
+        <div class="error" id="editError"></div>
+        <button class="btn" type="submit">Save Changes</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
