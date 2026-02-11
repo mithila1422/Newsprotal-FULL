@@ -1,0 +1,25 @@
+{
+  "users": [
+    { "id": 1, "name": "Alice" },
+    { "id": 2, "name": "Bob" },
+    { "id": 3, "name": "Charlie" }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "Welcome to the News Portal",
+      "body": "This is the first news post with more than twenty characters.",
+      "author_id": 1,
+      "comments": [
+        { "user_id": 2, "text": "Great start!" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tech News Today",
+      "body": "Technology is evolving rapidly across the globe.",
+      "author_id": 2,
+      "comments": []
+    }
+  ]
+}
